@@ -20,6 +20,7 @@ Writeup del laboratorio **Trust** de [DockerLabs](https://dockerlabs.es/), reali
 | IP objetivo | `172.17.0.2` |
 | Atacante | Kali Linux (`chifay@kali`) |
 | Fecha | 21/12/2026 |
+| Autor | chifay |
 
 ---
 
